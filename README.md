@@ -4,8 +4,9 @@ The named places and the cities of **French Guiana** (GF), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 12,725 places in 2 part(s) of this repository
+- 12,728 places in 2 part(s) of this repository
 - 1,221 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 676 transport stops and 35 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
